@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "framework": "nextjs",
+  "env": {
+    "ANTHROPIC_API_KEY": "@anthropic-api-key",
+    "PERPLEXITY_API_KEY": "@perplexity-api-key",
+    "HUBSPOT_API_KEY": "@hubspot-api-key",
+    "ZAPIER_WEBHOOK_URL": "@zapier-webhook-url"
+  }
+}

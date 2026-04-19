@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" fill="#09090B"/>
+  <rect x="8" y="8" width="176" height="176" fill="none" stroke="#1C2030" stroke-width="2"/>
+  <text x="96" y="80" font-family="serif" font-weight="bold" font-size="56" fill="#A78BFA" text-anchor="middle">AC</text>
+  <text x="96" y="128" font-family="monospace" font-size="14" fill="#6B7280" text-anchor="middle">APEX CMD</text>
+  <line x1="32" y1="145" x2="160" y2="145" stroke="#1C2030" stroke-width="1"/>
+  <rect x="40" y="155" width="16" height="8" rx="1" fill="#00BFFF" opacity="0.7"/>
+  <rect x="62" y="155" width="16" height="8" rx="1" fill="#39D353" opacity="0.7"/>
+  <rect x="84" y="155" width="16" height="8" rx="1" fill="#FF6B35" opacity="0.7"/>
+</svg>
